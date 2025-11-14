@@ -556,7 +556,6 @@
     (ok count)
   )
 )
-
 (define-public (update-agent-status (is-active bool))
   (let
     (
