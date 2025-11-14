@@ -121,7 +121,6 @@
   { agent-id: uint }
   { balance: uint }
 )
-
 ;; Transfer events
 (define-map transfer-events
   { transfer-id: uint, event-index: uint }
