@@ -582,7 +582,6 @@
     (ok true)
   )
 )
-
 (define-public (withdraw-platform-fees (amount uint))
   (begin
     (asserts! (is-eq tx-sender contract-owner) err-owner-only)
