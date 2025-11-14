@@ -58,7 +58,6 @@
     updated-by: principal
   }
 )
-
 ;; Remittance transfers
 (define-map transfers
   { transfer-id: uint }
