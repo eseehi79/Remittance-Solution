@@ -421,7 +421,6 @@
     (ok { transfer-id: transfer-id, reference-code: reference-code })
   )
 )
-
 (define-public (accept-transfer (transfer-id uint) (agent-fee uint))
   (let
     (
