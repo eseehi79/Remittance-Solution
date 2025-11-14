@@ -358,7 +358,6 @@
     (ok true)
   )
 )
-
 (define-public (create-transfer
                 (recipient-name (string-ascii 100))
                 (recipient-id (string-ascii 50))
