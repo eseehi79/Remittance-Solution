@@ -99,7 +99,6 @@
   { sender: principal }
   { count: uint }
 )
-
 ;; Track transfers by agent
 (define-map agent-transfers
   { agent-id: uint, index: uint }
